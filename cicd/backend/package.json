@@ -1,0 +1,20 @@
+{
+  "name": "pipelineops-backend",
+  "version": "1.0.0",
+  "description": "CI/CD Pipeline Dashboard REST API — Node.js, Express, Jenkins, Docker, AWS",
+  "main": "src/server.js",
+  "scripts": {
+    "start": "node src/server.js",
+    "dev": "nodemon src/server.js"
+  },
+  "dependencies": {
+    "express": "^4.18.3",
+    "cors": "^2.8.5",
+    "dotenv": "^16.4.5",
+    "uuid": "^9.0.1",
+    "axios": "^1.6.8"
+  },
+  "devDependencies": {
+    "nodemon": "^3.1.0"
+  }
+}
